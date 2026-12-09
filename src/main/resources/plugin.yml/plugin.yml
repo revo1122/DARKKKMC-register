@@ -1,0 +1,30 @@
+name: DarkMc-Register
+version: '1.0.0'
+main: me.revo.auth.RevoAuth
+api-version: '1.21'
+author: Revo
+description: Registration and Login System
+
+softdepend:
+  - FastLogin
+
+commands:
+  register:
+    description: Register a new account
+    aliases: [reg]
+  login:
+    description: Login to your account
+    aliases: [l]
+  changepassword:
+    description: Change your password
+    aliases: [changepass]
+  darkmcregister:
+    description: Admin management commands
+
+permissions:
+  darkmcregister.admin:
+    description: Admin commands
+    default: op
+  darkmcregister.bypass:
+    description: Bypass authentication
+    default: op
