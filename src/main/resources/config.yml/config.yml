@@ -1,0 +1,40 @@
+# DarkMc-Register Configuration
+# Developer: Revo
+
+minimum-password-length: 8
+
+max-login-attempts: 5
+lockout-seconds: 60
+login-timeout-seconds: 60
+
+blindness-duration-seconds: 180
+
+bypass-permission: "darkmcregister.bypass"
+
+messages:
+  prefix: "&8[&bDarkMc&8] &r"
+
+  checking-account: "&eChecking your account..."
+  login-needed: "&cPlease login using /login <password>"
+  register-needed: "&ePlease register using /register <password> <password>"
+  premium-login: "&aPremium account verified! Welcome."
+  timeout: "&cLogin timeout! Please reconnect."
+
+  already-authenticated: "&aYou are already logged in."
+  already-registered: "&cYou already have an account."
+  not-registered: "&cYou don't have an account."
+
+  usage-register: "&eUsage: /register <password> <password>"
+  usage-login: "&eUsage: /login <password>"
+  usage-change: "&eUsage: /changepassword <old> <new>"
+
+  password-mismatch: "&cPasswords do not match."
+  password-short: "&cPassword must be at least %min% characters."
+  wrong-password: "&cIncorrect password."
+  locked: "&cToo many attempts! Wait %seconds% seconds."
+
+  registered: "&aRegistration successful!"
+  logged-in: "&aLogin successful! Welcome."
+  password-changed: "&aPassword changed successfully."
+
+  admin-only: "&cYou don't have permissifile9
